@@ -1,0 +1,5 @@
+# idea folder
+/.idea
+
+# mac os meta
+.DS_Store
